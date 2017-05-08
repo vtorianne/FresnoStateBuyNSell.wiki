@@ -5,7 +5,7 @@
 * User account registration will be more secure 
 * Users login will be safeguarded 
 * Users will be able to search and apply filters to listings
-! (https://github.com/vtorianne/FresnoStateBuyNSell/blob/Johnathan-Hill/RegisterSecurity.png).
+! (https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png).
 
 
 ## Management
