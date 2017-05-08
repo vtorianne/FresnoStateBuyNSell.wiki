@@ -22,4 +22,4 @@
 - Condition: New/Used
 - Search: Keywords
 - Filter: Best user rating/ Most recently posted listings 
-<img src="https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Filters.png" alt="alt text" width="500px">
+<img src="https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Filters.png" alt="alt text" width="300px">
