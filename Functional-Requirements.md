@@ -5,7 +5,7 @@
 * User account registration will be more secure 
 * Users login will be safeguarded 
 * Users will be able to search and apply filters to listings
-
+![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png)
 
 ## Management
 
@@ -16,7 +16,11 @@
 - Mark and un-mark as sold
 ![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Dashboard%20.png) 
 
+
+### Search features and functionality for listings 
 - Price: low to high
 - Condition: New/Used
 - Search: Keywords
 - Filter: Best user rating/ Most recently posted listings 
+![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Filters.png)
+
