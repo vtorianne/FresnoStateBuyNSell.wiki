@@ -14,9 +14,9 @@
 - Edit Fields (Description, Title, etc..)
 - Manage updated timestamp
 - Mark and un-mark as sold
+![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Dashboard%20.png) 
 
-### Search features and functionality for listings
 - Price: low to high
-- Condition: New/Used 
+- Condition: New/Used
 - Search: Keywords
 - Filter: Best user rating/ Most recently posted listings 
