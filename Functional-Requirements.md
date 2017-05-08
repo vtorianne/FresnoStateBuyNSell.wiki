@@ -1,18 +1,20 @@
 # Functional Requirements: 
 
-### Security
+## Security
 * Users will be able to reset their passwords via email
 * User account registration will be more secure 
 * Users login will be safeguarded 
 * Users will be able to search and apply filters to listings
 
-### Management
-* Sellers will be able to manage their own listings (dashboard)
-- Delete 
-- edit fields
-- manage updated timestamp
-- mark and un-mark as sold
+## Management
 
+### Sellers will be able to manage their own listings (dashboard)
+- Delete Posts
+- Edit Fields (Description, Title, etc..)
+- Manage updated timestamp
+- Mark and un-mark as sold
+
+### Search features and functionality for listings
 - Price: low to high
 - Condition: New/Used 
 - Search: Keywords
