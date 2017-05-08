@@ -6,7 +6,7 @@
 * Users login will be safeguarded 
 * Users will be able to search and apply filters to listings
 
-<img src="https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png" alt="alt text" width="300px">
+<img src="https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png" alt="alt text" width="300px" height="100px">
 
 ## Management
 
