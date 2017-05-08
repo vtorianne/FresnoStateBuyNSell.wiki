@@ -5,6 +5,7 @@
 * User account registration will be more secure 
 * Users login will be safeguarded 
 * Users will be able to search and apply filters to listings
+
 ![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png)
 
 ## Management
@@ -14,10 +15,9 @@
 - Edit Fields (Description, Title, etc..)
 - Manage updated timestamp
 - Mark and un-mark as sold
-![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Dashboard%20.png) 
+![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Dashboard.png)
 
-
-### Search features and functionality for listings 
+### Search features and functionality for listings
 - Price: low to high
 - Condition: New/Used
 - Search: Keywords
