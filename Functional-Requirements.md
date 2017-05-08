@@ -6,7 +6,7 @@
 * Users login will be safeguarded 
 * Users will be able to search and apply filters to listings
 
-![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png)
+![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/RegisterSecurity.png | width=300)
 
 ## Management
 
@@ -22,5 +22,5 @@
 - Condition: New/Used
 - Search: Keywords
 - Filter: Best user rating/ Most recently posted listings 
-![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Filters.png)
+![](https://raw.githubusercontent.com/vtorianne/FresnoStateBuyNSell/Johnathan-Hill/Filters.png | width=500)
 
