@@ -1,1 +1,1 @@
-[Presentation Slides](https://drive.google.com/open?id=1GRCF142yauQJU6vSVntYX07je0EuiuzLm5VuoyAYxzY)
+[Presentation Slides](https://docs.google.com/a/mail.fresnostate.edu/presentation/d/1GRCF142yauQJU6vSVntYX07je0EuiuzLm5VuoyAYxzY/edit?usp=sharing)
